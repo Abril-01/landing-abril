@@ -1,1 +1,969 @@
-<img src="img/retrato.jpg" alt="Abril Torralva" />
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abril Torralva — Educación y Política Educativa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-main: #FAF9F6;
+      --bg-alt: #EFECE6;
+      --bg-card: #FFFFFF;
+      --text-main: #22252A;
+      --text-muted: #525860;
+      --accent: #3B523E;
+      --accent-hover: #2B3D2E;
+      --accent-soft: #E6ECE7;
+      --tag-policy: #3B523E;
+      --tag-class: #8C5843;
+      --tag-class-bg: #F5EBE6;
+      --border: #DFDBD2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Lora', Georgia, serif;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--text-main);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(250, 249, 246, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 68px;
+    }
+
+    .brand {
+      font-family: 'Lora', Georgia, serif;
+      font-weight: 600;
+      font-size: 1.15rem;
+      color: var(--text-main);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 72px 0 80px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: 2.75rem;
+      margin-bottom: 14px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-subtitle {
+      font-size: 1.18rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 22px;
+    }
+
+    .hero-bio {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      max-width: 58ch;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--accent-soft);
+      color: var(--accent-hover);
+    }
+
+    .hero-photo {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: 0 12px 30px rgba(34, 37, 42, 0.06);
+      display: block;
+    }
+
+    /* Sections */
+    section {
+      padding: 76px 0;
+    }
+
+    .section-alt {
+      background-color: var(--bg-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      margin-bottom: 40px;
+      max-width: 68ch;
+    }
+
+    .section-header h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
+
+    /* Sobre mí */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+    }
+
+    .about-text p {
+      margin-bottom: 18px;
+      color: var(--text-main);
+    }
+
+    .quote-box {
+      background-color: var(--bg-card);
+      border-left: 4px solid var(--accent);
+      padding: 24px 28px;
+      border-radius: 0 10px 10px 0;
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      margin-top: 8px;
+    }
+
+    .quote-box p {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 1.08rem;
+      color: var(--text-main);
+      margin: 0;
+    }
+
+    /* Recorrido */
+    .exp-list {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .exp-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+    }
+
+    .exp-featured {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .exp-meta {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .exp-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 14px;
+    }
+
+    .exp-card p {
+      margin-bottom: 14px;
+      color: var(--text-main);
+    }
+
+    .exp-takeaway {
+      background-color: var(--bg-main);
+      padding: 16px 20px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      font-size: 0.95rem;
+      margin-top: 16px;
+      margin-bottom: 16px;
+    }
+
+    .exp-photo {
+      width: 100%;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      object-fit: cover;
+      aspect-ratio: 4 / 3;
+      display: block;
+    }
+
+    .other-exp-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px 28px;
+      margin-top: 14px;
+    }
+
+    .other-exp-list li {
+      font-size: 0.95rem;
+      padding-left: 16px;
+      border-left: 2px solid var(--accent);
+    }
+
+    .other-exp-list strong {
+      display: block;
+      color: var(--text-main);
+      margin-bottom: 2px;
+    }
+
+    /* Filtros y Proyectos */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+
+    .filter-btn {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .filter-btn.active {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+
+    .project-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(34, 37, 42, 0.05);
+    }
+
+    .project-card.hidden {
+      display: none;
+    }
+
+    .project-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+
+    .tag-policy {
+      background-color: var(--accent-soft);
+      color: var(--tag-policy);
+    }
+
+    .tag-class {
+      background-color: var(--tag-class-bg);
+      color: var(--tag-class);
+    }
+
+    .project-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 6px;
+    }
+
+    .project-subtitle {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .project-desc {
+      font-size: 0.95rem;
+      color: var(--text-main);
+      margin-bottom: 20px;
+    }
+
+    .project-gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .project-gallery img,
+    .project-single-img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    .project-single-img {
+      margin-bottom: 18px;
+      max-height: 240px;
+    }
+
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--accent);
+      margin-top: auto;
+    }
+
+    .project-link:hover {
+      text-decoration: underline;
+    }
+
+    .project-note {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    /* Formación y herramientas */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+
+    .edu-box {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+    }
+
+    .edu-box h3 {
+      font-size: 1.25rem;
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .edu-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .edu-list li {
+      font-size: 0.95rem;
+    }
+
+    .edu-list strong {
+      display: block;
+      color: var(--text-main);
+    }
+
+    .edu-list span {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* Contacto / Footer */
+    footer {
+      background-color: var(--accent);
+      color: #FFFFFF;
+      padding: 72px 0 48px;
+    }
+
+    footer h2 {
+      color: #FFFFFF;
+      font-size: 2.1rem;
+      margin-bottom: 14px;
+    }
+
+    footer p {
+      color: rgba(255, 255, 255, 0.88);
+      max-width: 58ch;
+      font-size: 1.05rem;
+      margin-bottom: 32px;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+
+    .btn-light {
+      background-color: #FFFFFF;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .btn-light:hover {
+      background-color: var(--bg-alt);
+      color: var(--accent-hover);
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      color: #FFFFFF;
+    }
+
+    .btn-outline-light:hover {
+      background-color: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      padding-top: 24px;
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.75);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (max-width: 820px) {
+      .hero-grid,
+      .about-grid,
+      .exp-featured,
+      .projects-grid,
+      .edu-grid,
+      .other-exp-list {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 48px 0 56px;
+      }
+
+      .hero h1 {
+        font-size: 2.15rem;
+      }
+
+      .hero-photo {
+        max-width: 380px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">Abril Torralva</a>
+      <ul class="nav-links">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#recorrido">Recorrido</a></li>
+        <li><a href="#producciones">Producciones y proyectos</a></li>
+        <li><a href="#formacion">Formación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Hola, soy Abril Torralva</h1>
+          <p class="hero-subtitle">Licenciada en Psicología, educadora y coordinadora de proyectos educativos.</p>
+          <p class="hero-bio">
+            Acompañé procesos de aprendizaje en el aula, coordiné un congreso educativo para 11 países de América Latina y hoy me formo en Política Educativa en la Universidad Torcuato Di Tella. Busco aportar mi experiencia en coordinación de programas y proyectos en organizaciones sociales, espacios de política educativa o gestión pública.
+          </p>
+          <div class="btn-group">
+            <a href="https://wa.me/5491156907262?text=Hola%20Abril,%20vi%20tu%20web%20profesional%20y%20me%20gustar%C3%ADa%20conversar%20con%20vos" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Escribime por WhatsApp
+            </a>
+            <a href="#producciones" class="btn btn-secondary">
+              Conocé mis trabajos
+            </a>
+          </div>
+        </div>
+        <div>
+          <img src="retrato.jpg" alt="Abril Torralva" class="hero-photo" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="sobre-mi" class="section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Quién soy y qué me mueve</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Toda mi carrera está atravesada por la educación. La educación que recibí desde chica me forjó como persona y me cambió la vida; por eso estoy convencida de que es el eslabón clave para que una sociedad funcione. Con los años entendí que, además del trabajo en el aula, me interesa profundamente la política como herramienta para generar oportunidades reales de aprendizaje a gran escala, tanto desde las organizaciones de la sociedad civil como desde el ámbito de la política educativa.
+            </p>
+            <p>
+              Soy Licenciada en Psicología (UCA) y trabajé cuatro años como docente. Enseñar en contextos muy distintos —desde un aula equipada en Recoleta hasta un galpón en Barracas o la secundaria del Barrio Mugica— me enseñó que en cualquier lugar se puede enseñar y aprender con voluntad, esfuerzo y creatividad, y que las comunidades tienen una potencia enorme que vale la pena escuchar y convertir en proyecto.
+            </p>
+          </div>
+          <div class="about-text">
+            <p>
+              En mi trabajo llevo la creatividad como bandera, me comprometo con responsabilidad con cada proyecto que asumo y construyo vínculos desde el respeto y la escucha. Me interesa especialmente el liderazgo estudiantil y los liderazgos colectivos, y disfruto armar equipo para que las cosas pasen.
+            </p>
+            <div class="quote-box">
+              <p>“Descubrí que lo que más disfruto es diseñar experiencias de aprendizaje significativas y creativas para los estudiantes.”</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recorrido -->
+    <section id="recorrido">
+      <div class="container">
+        <div class="section-header">
+          <h2>Mi recorrido</h2>
+          <p>Experiencias de coordinación regional, trabajo en aula y acompañamiento educativo.</p>
+        </div>
+
+        <div class="exp-list">
+          <!-- Latido Latino -->
+          <article class="exp-card exp-featured">
+            <div>
+              <div class="exp-meta">Enseñá por Argentina · Marzo a septiembre de 2026</div>
+              <h3>Coordinadora General de Latido Latino 2026</h3>
+              <p>
+                Coordiné de manera integral la novena edición de Latido Latino —y primera realizada en Argentina—, el congreso regional de la red Teach For All que reunió a más de 250 participantes y organizaciones de 11 países aliados. Tuve a cargo la planificación, la agenda, el presupuesto, la logística, el seguimiento de proveedores, la articulación de alianzas con empresas hoteleras y de transporte, y el fortalecimiento de la red de alumni en América Latina. También participé en estrategias de búsqueda de recursos y en la redacción de una propuesta de financiamiento ante la Unión Europea.
+              </p>
+              <div class="exp-takeaway">
+                <strong>Qué me llevé:</strong> Insertarme en un equipo latinoamericano ya conformado y con pocos meses por delante fue un desafío enorme. Aprendí que se puede liderar con calma, respeto y alegría incluso frente a problemas urgentes, y que escuchar al equipo suele ser el mejor punto de partida para innovar.
+              </div>
+              <a href="https://www.ensenaporargentina.org/latidolatino2026" target="_blank" rel="noopener noreferrer" class="project-link">
+                Conocer Latido Latino 2026 ↗
+              </a>
+            </div>
+            <div>
+              <img src="latido-latino.jpg" alt="Abril Torralva en el escenario de Latido Latino 2026" class="exp-photo" />
+            </div>
+          </article>
+
+          <!-- Enseñá por Argentina -->
+          <article class="exp-card">
+            <div class="exp-meta">Enseñá por Argentina · 2024 – 2025</div>
+            <h3>Programa de Liderazgo Colectivo y Docente de Jornada Extendida</h3>
+            <p>
+              Participé de este programa de dos años que combina 300 horas de formación en liderazgo con práctica docente en escuelas públicas de la Ciudad de Buenos Aires. Durante dos años di clases en la secundaria del Polo Educativo Mugica (Barrio Mugica) y trabajé en el espacio <em>Investigación en Acción</em>, articulando ciencias sociales, estrategias de aprendizaje y habilidades socioemocionales (autonomía, autorregulación y empatía). También adapté materiales para estudiantes migrantes de habla rusa, china y portuguesa usando el inglés como idioma puente, diseñé junto con mis estudiantes proyectos comunitarios distinguidos en la Feria de Ciencias de CABA y fui tutora en el seminario de formación de la cohorte 2026 en el Colegio Madre Teresa.
+            </p>
+            <div class="exp-takeaway">
+              <strong>Qué me llevé:</strong> Trabajar en el Barrio Mugica transformó mi manera de mirar y escuchar. Confirmé que mi fortaleza está en armar equipo con los estudiantes y diseñar propuestas pedagógicas que conecten la escuela con su realidad cotidiana.
+            </div>
+          </article>
+
+          <!-- Otras experiencias -->
+          <article class="exp-card">
+            <div class="exp-meta">2018 – 2023</div>
+            <h3>Otras experiencias en educación e infancia</h3>
+            <ul class="other-exp-list">
+              <li>
+                <strong>Au pair en Eslovaquia (2023)</strong>
+                Un año acompañando la crianza y el aprendizaje de dos niñas de 2 y 6 años cuya lengua materna era el eslovaco, comunicándonos íntegramente en inglés.
+              </li>
+              <li>
+                <strong>Maestra de inglés — Nightingale Kindergarten (2021 – 2022)</strong>
+                Dos años a cargo de sala de dos en un colegio bilingüe, planificando y dictando clases en inglés y acompañando el vínculo con las familias.
+              </li>
+              <li>
+                <strong>Auxiliar de sala — Red Layla (febrero – abril 2022)</strong>
+                Planificación y dictado de unidades pedagógicas, informes de seguimiento y reuniones con familias.
+              </li>
+              <li>
+                <strong>Mentoría virtual “Construir Comunidad” — Fundación Horacio Zorraquín (2019)</strong>
+                Acompañamiento virtual a docentes y estudiantes de la Escuela N.º 4 “Héroes de Malvinas” de Zárate en el diseño de un proyecto comunitario premiado por la fundación.
+              </li>
+              <li>
+                <strong>Talleres de salud menstrual (2019)</strong>
+                Facilitación de charlas y material educativo en séptimo grado con Always en escuelas.
+              </li>
+              <li>
+                <strong>Acompañamiento terapéutico escolar (2018)</strong>
+                Acompañamiento individual a un adolescente en su trayectoria escolar en articulación con la psicóloga a cargo.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Producciones y proyectos -->
+    <section id="producciones" class="section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Producciones y proyectos destacados</h2>
+          <p>Una selección de investigaciones, análisis de política educativa y experiencias pedagógicas que diseñé o coordiné.</p>
+        </div>
+
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">Todos (7)</button>
+          <button class="filter-btn" data-filter="politica">Política Educativa</button>
+          <button class="filter-btn" data-filter="aula">Proyectos en Aula y Comunidad</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 1. TIF -->
+          <article class="project-card" data-category="politica">
+            <div>
+              <span class="project-tag tag-policy">Política Educativa</span>
+              <h3>La construcción del liderazgo escolar a lo largo de la trayectoria docente (TIF)</h3>
+              <p class="project-subtitle">Especialización en Política Educativa (UTDT) · Noviembre 2026 · Aprobado con 9</p>
+              <p class="project-desc">
+                En mi trabajo final integrador analicé qué oportunidades ofrece el sistema educativo de CABA para reconocer y acompañar, antes de llegar a un cargo directivo, lo que llamo “precursores del liderazgo”. Combiné revisión normativa (Ley 6.544 y política <em>Ser Docente</em>) con una entrevista al Subsecretario de Planeamiento e Innovación Educativa de CABA, Óscar Ghillione. Propongo pensar la preparación directiva como un proceso continuo con roles intermedios claros y acompañados.
+              </p>
+            </div>
+            <a href="https://drive.google.com/file/d/1cW5bMXuF7mmoC309qKOJMSRB4Z2tfAeH/view" target="_blank" rel="noopener noreferrer" class="project-link">
+              Leer trabajo completo ↗
+            </a>
+          </article>
+
+          <!-- 2. Video Canva -->
+          <article class="project-card" data-category="politica">
+            <div>
+              <span class="project-tag tag-policy">Política Educativa</span>
+              <h3>Trabajo sobre Política Educativa: formación docente</h3>
+              <p class="project-subtitle">Video de análisis en primera persona · Especialización en Política Educativa (UTDT)</p>
+              <p class="project-desc">
+                En este video de cinco minutos recorro la historia de la formación y las políticas docentes en Argentina —desde las escuelas normales y la Ley 1420 hasta el INFoD y los sistemas de evaluación— para pensar cómo cada decisión impacta en la vida cotidiana del aula. Cruzo ese recorrido con mi propia experiencia docente y con las propuestas de Argentinos por la Educación para jerarquizar la carrera y la formación.
+              </p>
+            </div>
+            <a href="https://canva.link/y3b1uyuip7rz627" target="_blank" rel="noopener noreferrer" class="project-link">
+              Ver video en Canva ↗
+            </a>
+          </article>
+
+          <!-- 3. Memorando -->
+          <article class="project-card" data-category="politica">
+            <div>
+              <span class="project-tag tag-policy">Política Educativa</span>
+              <h3>Ingreso vs. Acceso en el sistema universitario argentino</h3>
+              <p class="project-subtitle">Memorando académico · Materia “La Universidad Argentina: Política, Gestión y Sentido” (UTDT)</p>
+              <p class="project-desc">
+                Un análisis sobre la tensión entre el ingreso irrestricto y el acceso efectivo en la universidad pública argentina, apoyado en datos de deserción y en una comparación con los sistemas de Bolivia, Chile y Brasil. A partir de ese diagnóstico, diseño una propuesta de ingreso por etapas para la UBA que busca mejorar el acompañamiento inicial sin perder equidad, evaluando tanto sus beneficios como sus tensiones institucionales.
+              </p>
+            </div>
+            <a href="https://docs.google.com/document/d/15ZV1anzxA-OHBZHOl_P5L5Nf0F01K1If_tCkRghHUR8/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="project-link">
+              Leer memorando ↗
+            </a>
+          </article>
+
+          <!-- 4. EcoEmprendedores -->
+          <article class="project-card" data-category="aula">
+            <div>
+              <span class="project-tag tag-class">Proyectos en Aula y Comunidad</span>
+              <h3>EcoEmprendedores: impacto ambiental y comunitario</h3>
+              <p class="project-subtitle">Proyecto interdisciplinario · Escuela Polo Educativo Mugica (EEM 6 D.E. 1), 2025</p>
+              <div class="project-gallery">
+                <img src="reciclaje-punto.jpg" alt="Punto de reciclaje de botellas y tapitas en la escuela" />
+                <img src="reciclaje-estudiantes.jpg" alt="Estudiantes decorando el punto de reciclaje" />
+              </div>
+              <p class="project-desc">
+                Diseñé este proyecto para primer año de secundaria dentro de la Jornada Extendida <em>Aprende +</em>, integrando investigación en acción, matemática y alfabetización. Partimos de un diagnóstico sobre los residuos en la escuela y el barrio, nos vinculamos con cooperativas y emprendedores sustentables, e instalamos junto a los estudiantes un punto de reciclaje de botellas y tapitas en la escuela para promover la separación en origen y reducir plásticos de un solo uso.
+              </p>
+            </div>
+            <a href="https://docs.google.com/document/d/1pYir954yEfvANNFeCn7k5RJZywSYoaKGEdeYughqq4Y/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="project-link">
+              Ver planificación del proyecto ↗
+            </a>
+          </article>
+
+          <!-- 5. Proyecto del agua -->
+          <article class="project-card" data-category="aula">
+            <div>
+              <span class="project-tag tag-class">Proyectos en Aula y Comunidad</span>
+              <h3>Conociéndonos como el Agua</h3>
+              <p class="project-subtitle">Recurso pedagógico digital · Estudiantes de 7mo grado</p>
+              <p class="project-desc">
+                Una página web que construí junto a mis estudiantes de séptimo grado para trabajar una unidad sobre el cuidado del agua. Funcionó como una pizarra virtual viva con línea de tiempo clase a clase, juegos, autoevaluaciones y las investigaciones de los grupos (“Las Máquinas” y “Los Valientes”) sobre hidratación, acceso al agua potable y contaminación. Fue mi primera experiencia integrando herramientas digitales e inteligencia artificial en el aula.
+              </p>
+            </div>
+            <a href="https://abriltorralva.wixsite.com/my-site" target="_blank" rel="noopener noreferrer" class="project-link">
+              Visitar el sitio del proyecto ↗
+            </a>
+          </article>
+
+          <!-- 6. Revista Aula Naturaleza -->
+          <article class="project-card" data-category="aula">
+            <div>
+              <span class="project-tag tag-class">Proyectos en Aula y Comunidad</span>
+              <h3>Revista Aula Naturaleza</h3>
+              <p class="project-subtitle">Coordinación editorial · Intercambio en Quinta Esencia, Amartya y Enseñá por Argentina (2025)</p>
+              <p class="project-desc">
+                Dentro de mi formación en Enseñá por Argentina gané una beca para participar del intercambio <em>Aula Naturaleza</em> en Quinta Esencia (Mar Chiquita), junto a Amartya y Ciencia para Argentina, enfocado en educación ambiental y bioconstrucción. Coordiné la creación y edición de esta revista digital que reúne las crónicas, aprendizajes y experiencias de profesionales, alumni y staff durante el encuentro.
+              </p>
+            </div>
+            <a href="https://heyzine.com/flip-book/8f26d20b7c.html" target="_blank" rel="noopener noreferrer" class="project-link">
+              Explorar la revista ↗
+            </a>
+          </article>
+
+          <!-- 7. Arte callejero y emociones -->
+          <article class="project-card" data-category="aula">
+            <div>
+              <span class="project-tag tag-class">Proyectos en Aula y Comunidad</span>
+              <h3>Arte callejero y emociones</h3>
+              <p class="project-subtitle">Proyecto propio en el aula · Jornada Extendida en Barracas, 2025</p>
+              <img src="arte-lana-roja.jpg" alt="Cierre del proyecto de arte callejero y emociones con lana roja" class="project-single-img" />
+              <p class="project-desc">
+                Un proyecto que diseñé para explorar la historia y el presente del arte callejero y los murales en Barracas y La Boca —los barrios de mis estudiantes— articulándolo con una unidad previa sobre reconocimiento emocional. Como no contábamos con una pared para pintar, armamos un mural en papel en nuestro espacio educativo: los chicos dibujaron a dos chicas sosteniendo distintas emociones como si fueran globos unidos por lana roja.
+              </p>
+            </div>
+            <span class="project-note">Experiencia documentada en el aula</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formación y herramientas -->
+    <section id="formacion">
+      <div class="container">
+        <div class="section-header">
+          <h2>Formación y herramientas</h2>
+        </div>
+
+        <div class="edu-grid">
+          <div class="edu-box">
+            <h3>Formación académica y complementaria</h3>
+            <ul class="edu-list">
+              <li>
+                <strong>Especialización en Política Educativa</strong>
+                <span>Universidad Torcuato Di Tella (2025 – en curso)</span>
+              </li>
+              <li>
+                <strong>Licenciatura en Psicología</strong>
+                <span>Universidad Católica Argentina (2017 – 2022) · Tesis sobre la implementación de la Educación Sexual Integral (ESI) en las provincias argentinas, con foco en el norte del país.</span>
+              </li>
+              <li>
+                <strong>Programa de Liderazgo Colectivo</strong>
+                <span>Enseñá por Argentina (2024 – 2025), incluyendo el intercambio de educación ambiental Aula Naturaleza en Quinta Esencia junto a Amartya (2025).</span>
+              </li>
+              <li>
+                <strong>Curso de Oratoria</strong>
+                <span>Aprender de Grandes, dictado por Gerry Garbulsky (2024).</span>
+              </li>
+              <li>
+                <strong>Actualización en diagnóstico y tratamiento de la dislexia</strong>
+                <span>NeuroEduca (2020).</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="edu-box">
+            <h3>Herramientas y competencias</h3>
+            <ul class="edu-list">
+              <li>
+                <strong>Gestión y liderazgo</strong>
+                <span>Planificación y seguimiento de proyectos, presupuestos, coordinación de equipos interdisciplinarios y articulación con aliados y proveedores.</span>
+              </li>
+              <li>
+                <strong>Diseño pedagógico</strong>
+                <span>Elaboración de secuencias didácticas, proyectos interdisciplinarios y proyectos de impacto comunitario.</span>
+              </li>
+              <li>
+                <strong>Herramientas digitales e IA</strong>
+                <span>Google Workspace (avanzado), Canva (uso frecuente) y herramientas de IA (ChatGPT, Claude, Gemini) en desarrollo continuo —de hecho, el desarrollo de esta landing fue realizado por mí con Gemini AI—.</span>
+              </li>
+              <li>
+                <strong>Idiomas</strong>
+                <span>Inglés intermedio con experiencia concreta enseñando y trabajando en inglés (colegio bilingüe, experiencia au pair en Eslovaquia y adaptación de materiales para estudiantes migrantes).</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contacto -->
+  <footer id="contacto">
+    <div class="container">
+      <h2>Conversemos</h2>
+      <p>
+        Si buscás sumar a alguien con recorrido en el aula, capacidad de gestión de equipos y mirada de política educativa para proyectos en ONGs, instituciones educativas o el sector público, me encantaría conversar.
+      </p>
+      <div class="contact-actions">
+        <a href="https://wa.me/5491156907262?text=Hola%20Abril,%20vi%20tu%20web%20profesional%20y%20me%20gustar%C3%ADa%20conversar%20con%20vos" target="_blank" rel="noopener noreferrer" class="btn btn-light">
+          Escribime por WhatsApp
+        </a>
+        <a href="mailto:abriltorralva@gmail.com" class="btn btn-outline-light">
+          abriltorralva@gmail.com
+        </a>
+        <a href="https://www.linkedin.com/in/abriltorralva" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+          LinkedIn ↗
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <span>Abril Torralva · Buenos Aires, Argentina</span>
+        <span>Desarrollo web realizado con Gemini AI</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        filterButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+
+        const filter = button.getAttribute('data-filter');
+
+        projectCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
