@@ -1,1 +1,9 @@
+media:
+  input: ""
+  output: ""
 
+content:
+  - name: pagina
+    label: Página Principal (HTML)
+    type: file
+    path: index.html
