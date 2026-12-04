@@ -65,7 +65,6 @@
       padding: 0 24px;
     }
 
-    /* Header */
     header {
       position: sticky;
       top: 0;
@@ -105,7 +104,6 @@
       color: var(--accent);
     }
 
-    /* Hero */
     .hero {
       padding: 72px 0 80px;
     }
@@ -189,7 +187,6 @@
       display: block;
     }
 
-    /* Sections */
     section {
       padding: 76px 0;
     }
@@ -215,7 +212,6 @@
       font-size: 1.02rem;
     }
 
-    /* Sobre mí */
     .about-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -246,7 +242,6 @@
       margin: 0;
     }
 
-    /* Recorrido */
     .exp-list {
       display: flex;
       flex-direction: column;
@@ -323,7 +318,6 @@
       margin-bottom: 2px;
     }
 
-    /* Filtros y Proyectos */
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
@@ -375,3 +369,246 @@
       transform: translateY(-2px);
       box-shadow: 0 10px 24px rgba(34, 37, 42, 0.05);
     }
+
+    .project-card.hidden {
+      display: none;
+    }
+
+    .project-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+
+    .tag-policy {
+      background-color: var(--accent-soft);
+      color: var(--tag-policy);
+    }
+
+    .tag-class {
+      background-color: var(--tag-class-bg);
+      color: var(--tag-class);
+    }
+
+    .project-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 6px;
+    }
+
+    .project-subtitle {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .project-desc {
+      font-size: 0.95rem;
+      color: var(--text-main);
+      margin-bottom: 20px;
+    }
+
+    .project-gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .project-gallery img,
+    .project-single-img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    .project-single-img {
+      margin-bottom: 18px;
+      max-height: 240px;
+    }
+
+    .project-links-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: auto;
+    }
+
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--accent);
+      margin-top: auto;
+    }
+
+    .project-link:hover {
+      text-decoration: underline;
+    }
+
+    .project-note {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    .edu-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+
+    .edu-box {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+    }
+
+    .edu-box h3 {
+      font-size: 1.25rem;
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .edu-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .edu-list li {
+      font-size: 0.95rem;
+    }
+
+    .edu-list strong {
+      display: block;
+      color: var(--text-main);
+    }
+
+    .edu-list span {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    footer {
+      background-color: var(--accent);
+      color: #FFFFFF;
+      padding: 72px 0 48px;
+    }
+
+    footer h2 {
+      color: #FFFFFF;
+      font-size: 2.1rem;
+      margin-bottom: 14px;
+    }
+
+    footer p {
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 62ch;
+      font-size: 1.05rem;
+      margin-bottom: 32px;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+
+    .btn-light {
+      background-color: #FFFFFF;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .btn-light:hover {
+      background-color: var(--bg-alt);
+      color: var(--accent-hover);
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      color: #FFFFFF;
+    }
+
+    .btn-outline-light:hover {
+      background-color: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      padding-top: 24px;
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.75);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (max-width: 820px) {
+      .hero-grid,
+      .about-grid,
+      .exp-featured,
+      .projects-grid,
+      .edu-grid,
+      .other-exp-list {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 48px 0 56px;
+      }
+
+      .hero h1 {
+        font-size: 2.15rem;
+      }
+
+      .hero-photo {
+        max-width: 380px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">Abril Torralva</a>
+      <ul class="nav-links">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#recorrido">Recorrido</a></li>
+        <li><a href="#producciones">Producciones y proyectos</a></li>
+        <li><a href="#formacion">Formación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Hola, soy Abril Torralva</h1>
+          <p class="hero-subtitle">Licenciada en Psicología, educadora y coordinadora de proyectos educativos.</p>
+          <p class="hero-bio">
+            Acompañé procesos de aprendizaje en el aula, coordiné un congreso educativo para 11 países de América Latina y hoy me formo en Política Educativa en la Universidad Torcuato Di Tella. Busco aportar mi experiencia en coordinación
