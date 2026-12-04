@@ -440,6 +440,13 @@
       max-height: 240px;
     }
 
+    .project-links-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: auto;
+    }
+
     .project-link {
       display: inline-flex;
       align-items: center;
@@ -516,8 +523,8 @@
     }
 
     footer p {
-      color: rgba(255, 255, 255, 0.88);
-      max-width: 58ch;
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 62ch;
       font-size: 1.05rem;
       margin-bottom: 32px;
     }
@@ -698,6 +705,15 @@
             </div>
           </article>
 
+          <!-- Fundación SCALA -->
+          <article class="exp-card">
+            <div class="exp-meta">Fundación SCALA · 2025</div>
+            <h3>Asesora pedagógica — Proyecto “SCALA en escuelas”</h3>
+            <p>
+              Durante todo 2025 acompañé como asesora pedagógica a la Fundación SCALA en el desarrollo de “SCALA en escuelas”, un producto educativo de ocho clases pensado para que los chicos reciban herramientas para crear su propio emprendimiento. Mi aporte estuvo en la mirada pedagógica: ayudar a diseñar bien las clases y la forma de llevarlas adelante.
+            </p>
+          </article>
+
           <!-- Otras experiencias -->
           <article class="exp-card">
             <div class="exp-meta">2018 – 2023</div>
@@ -742,7 +758,7 @@
         </div>
 
         <div class="filter-bar">
-          <button class="filter-btn active" data-filter="all">Todos (7)</button>
+          <button class="filter-btn active" data-filter="all">Todos (9)</button>
           <button class="filter-btn" data-filter="politica">Política Educativa</button>
           <button class="filter-btn" data-filter="aula">Proyectos en Aula y Comunidad</button>
         </div>
@@ -763,7 +779,7 @@
             </a>
           </article>
 
-          <!-- 2. Video Canva -->
+          <!-- 2. Video Política Educativa -->
           <article class="project-card" data-category="politica">
             <div>
               <span class="project-tag tag-policy">Política Educativa</span>
@@ -773,8 +789,8 @@
                 En este video de cinco minutos recorro la historia de la formación y las políticas docentes en Argentina —desde las escuelas normales y la Ley 1420 hasta el INFoD y los sistemas de evaluación— para pensar cómo cada decisión impacta en la vida cotidiana del aula. Cruzo ese recorrido con mi propia experiencia docente y con las propuestas de Argentinos por la Educación para jerarquizar la carrera y la formación.
               </p>
             </div>
-            <a href="https://canva.link/y3b1uyuip7rz627" target="_blank" rel="noopener noreferrer" class="project-link">
-              Ver video en Canva ↗
+            <a href="https://drive.google.com/file/d/14kk4onF5zm8VN4GBSBSAucx38g4KN6tJ/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="project-link">
+              Ver video ↗
             </a>
           </article>
 
@@ -793,177 +809,15 @@
             </a>
           </article>
 
-          <!-- 4. EcoEmprendedores -->
-          <article class="project-card" data-category="aula">
+          <!-- 4. M.A.T.E. -->
+          <article class="project-card" data-category="politica">
             <div>
-              <span class="project-tag tag-class">Proyectos en Aula y Comunidad</span>
-              <h3>EcoEmprendedores: impacto ambiental y comunitario</h3>
-              <p class="project-subtitle">Proyecto interdisciplinario · Escuela Polo Educativo Mugica (EEM 6 D.E. 1), 2025</p>
-              <div class="project-gallery">
-                <img src="reciclaje-punto.jpg" alt="Punto de reciclaje de botellas y tapitas en la escuela" />
-                <img src="reciclaje-estudiantes.jpg" alt="Estudiantes decorando el punto de reciclaje" />
-              </div>
+              <span class="project-tag tag-policy">Política Educativa</span>
+              <h3>M.A.T.E. (Movimiento Argentino de Transformación y Encuentro)</h3>
+              <p class="project-subtitle">Participación · Política Educativa y Comunidad</p>
               <p class="project-desc">
-                Diseñé este proyecto para primer año de secundaria dentro de la Jornada Extendida <em>Aprende +</em>, integrando investigación en acción, matemática y alfabetización. Partimos de un diagnóstico sobre los residuos en la escuela y el barrio, nos vinculamos con cooperativas y emprendedores sustentables, e instalamos junto a los estudiantes un punto de reciclaje de botellas y tapitas en la escuela para promover la separación en origen y reducir plásticos de un solo uso.
+                Soy parte de M.A.T.E., un grupo mayormente de jóvenes que creemos que la política puede cambiar la sociedad y que para hacer política no hacen falta cargos, sino pensar en una comunidad y, conociéndola y con evidencia, generar propuestas para transformarla. En el movimiento aporto ideas, construcción y diseño de propuestas, y sobre todo ideas de educación para el grupo. Entre nuestras iniciativas, realizamos encuestas en Devoto para un proyecto sobre qué hacer con la cárcel de Devoto, una charla de salud mental y deporte para un club deportivo y su comunidad, y participamos de la charla sobre la Generación Z en la UCA, a la que fui en representación de M.A.T.E.
               </p>
             </div>
-            <a href="https://docs.google.com/document/d/1pYir954yEfvANNFeCn7k5RJZywSYoaKGEdeYughqq4Y/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="project-link">
-              Ver planificación del proyecto ↗
-            </a>
-          </article>
-
-          <!-- 5. Proyecto del agua -->
-          <article class="project-card" data-category="aula">
-            <div>
-              <span class="project-tag tag-class">Proyectos en Aula y Comunidad</span>
-              <h3>Conociéndonos como el Agua</h3>
-              <p class="project-subtitle">Recurso pedagógico digital · Estudiantes de 7mo grado</p>
-              <p class="project-desc">
-                Una página web que construí junto a mis estudiantes de séptimo grado para trabajar una unidad sobre el cuidado del agua. Funcionó como una pizarra virtual viva con línea de tiempo clase a clase, juegos, autoevaluaciones y las investigaciones de los grupos (“Las Máquinas” y “Los Valientes”) sobre hidratación, acceso al agua potable y contaminación. Fue mi primera experiencia integrando herramientas digitales e inteligencia artificial en el aula.
-              </p>
-            </div>
-            <a href="https://abriltorralva.wixsite.com/my-site" target="_blank" rel="noopener noreferrer" class="project-link">
-              Visitar el sitio del proyecto ↗
-            </a>
-          </article>
-
-          <!-- 6. Revista Aula Naturaleza -->
-          <article class="project-card" data-category="aula">
-            <div>
-              <span class="project-tag tag-class">Proyectos en Aula y Comunidad</span>
-              <h3>Revista Aula Naturaleza</h3>
-              <p class="project-subtitle">Coordinación editorial · Intercambio en Quinta Esencia, Amartya y Enseñá por Argentina (2025)</p>
-              <p class="project-desc">
-                Dentro de mi formación en Enseñá por Argentina gané una beca para participar del intercambio <em>Aula Naturaleza</em> en Quinta Esencia (Mar Chiquita), junto a Amartya y Ciencia para Argentina, enfocado en educación ambiental y bioconstrucción. Coordiné la creación y edición de esta revista digital que reúne las crónicas, aprendizajes y experiencias de profesionales, alumni y staff durante el encuentro.
-              </p>
-            </div>
-            <a href="https://heyzine.com/flip-book/8f26d20b7c.html" target="_blank" rel="noopener noreferrer" class="project-link">
-              Explorar la revista ↗
-            </a>
-          </article>
-
-          <!-- 7. Arte callejero y emociones -->
-          <article class="project-card" data-category="aula">
-            <div>
-              <span class="project-tag tag-class">Proyectos en Aula y Comunidad</span>
-              <h3>Arte callejero y emociones</h3>
-              <p class="project-subtitle">Proyecto propio en el aula · Jornada Extendida en Barracas, 2025</p>
-              <img src="arte-lana-roja.jpg" alt="Cierre del proyecto de arte callejero y emociones con lana roja" class="project-single-img" />
-              <p class="project-desc">
-                Un proyecto que diseñé para explorar la historia y el presente del arte callejero y los murales en Barracas y La Boca —los barrios de mis estudiantes— articulándolo con una unidad previa sobre reconocimiento emocional. Como no contábamos con una pared para pintar, armamos un mural en papel en nuestro espacio educativo: los chicos dibujaron a dos chicas sosteniendo distintas emociones como si fueran globos unidos por lana roja.
-              </p>
-            </div>
-            <span class="project-note">Experiencia documentada en el aula</span>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Formación y herramientas -->
-    <section id="formacion">
-      <div class="container">
-        <div class="section-header">
-          <h2>Formación y herramientas</h2>
-        </div>
-
-        <div class="edu-grid">
-          <div class="edu-box">
-            <h3>Formación académica y complementaria</h3>
-            <ul class="edu-list">
-              <li>
-                <strong>Especialización en Política Educativa</strong>
-                <span>Universidad Torcuato Di Tella (2025 – en curso)</span>
-              </li>
-              <li>
-                <strong>Licenciatura en Psicología</strong>
-                <span>Universidad Católica Argentina (2017 – 2022) · Tesis sobre la implementación de la Educación Sexual Integral (ESI) en las provincias argentinas, con foco en el norte del país.</span>
-              </li>
-              <li>
-                <strong>Programa de Liderazgo Colectivo</strong>
-                <span>Enseñá por Argentina (2024 – 2025), incluyendo el intercambio de educación ambiental Aula Naturaleza en Quinta Esencia junto a Amartya (2025).</span>
-              </li>
-              <li>
-                <strong>Curso de Oratoria</strong>
-                <span>Aprender de Grandes, dictado por Gerry Garbulsky (2024).</span>
-              </li>
-              <li>
-                <strong>Actualización en diagnóstico y tratamiento de la dislexia</strong>
-                <span>NeuroEduca (2020).</span>
-              </li>
-            </ul>
-          </div>
-
-          <div class="edu-box">
-            <h3>Herramientas y competencias</h3>
-            <ul class="edu-list">
-              <li>
-                <strong>Gestión y liderazgo</strong>
-                <span>Planificación y seguimiento de proyectos, presupuestos, coordinación de equipos interdisciplinarios y articulación con aliados y proveedores.</span>
-              </li>
-              <li>
-                <strong>Diseño pedagógico</strong>
-                <span>Elaboración de secuencias didácticas, proyectos interdisciplinarios y proyectos de impacto comunitario.</span>
-              </li>
-              <li>
-                <strong>Herramientas digitales e IA</strong>
-                <span>Google Workspace (avanzado), Canva (uso frecuente) y herramientas de IA (ChatGPT, Claude, Gemini) en desarrollo continuo —de hecho, el desarrollo de esta landing fue realizado por mí con Gemini AI—.</span>
-              </li>
-              <li>
-                <strong>Idiomas</strong>
-                <span>Inglés intermedio con experiencia concreta enseñando y trabajando en inglés (colegio bilingüe, experiencia au pair en Eslovaquia y adaptación de materiales para estudiantes migrantes).</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Contacto -->
-  <footer id="contacto">
-    <div class="container">
-      <h2>Conversemos</h2>
-      <p>
-        Si buscás sumar a alguien con recorrido en el aula, capacidad de gestión de equipos y mirada de política educativa para proyectos en ONGs, instituciones educativas o el sector público, me encantaría conversar.
-      </p>
-      <div class="contact-actions">
-        <a href="https://wa.me/5491156907262?text=Hola%20Abril,%20vi%20tu%20web%20profesional%20y%20me%20gustar%C3%ADa%20conversar%20con%20vos" target="_blank" rel="noopener noreferrer" class="btn btn-light">
-          Escribime por WhatsApp
-        </a>
-        <a href="mailto:abriltorralva@gmail.com" class="btn btn-outline-light">
-          abriltorralva@gmail.com
-        </a>
-        <a href="https://www.linkedin.com/in/abriltorralva" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
-          LinkedIn ↗
-        </a>
-      </div>
-      <div class="footer-bottom">
-        <span>Abril Torralva · Buenos Aires, Argentina</span>
-        <span>Desarrollo web realizado con Gemini AI</span>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    const projectCards = document.querySelectorAll('.project-card');
-
-    filterButtons.forEach(button => {
-      button.addEventListener('click', () => {
-        filterButtons.forEach(btn => btn.classList.remove('active'));
-        button.classList.add('active');
-
-        const filter = button.getAttribute('data-filter');
-
-        projectCards.forEach(card => {
-          if (filter === 'all' || card.getAttribute('data-category') === filter) {
-            card.classList.remove('hidden');
-          } else {
-            card.classList.add('hidden');
-          }
-        });
-      });
-    });
-  </script>
-</body>
-</html>
+            <a href="https://www.instagram.com/hagamos.mate" target="_blank" rel="noopener noreferrer" class="project-link">
+              Conocer M.A
