@@ -65,6 +65,7 @@
       padding: 0 24px;
     }
 
+    /* Header */
     header {
       position: sticky;
       top: 0;
@@ -104,6 +105,7 @@
       color: var(--accent);
     }
 
+    /* Hero */
     .hero {
       padding: 72px 0 80px;
     }
@@ -187,6 +189,7 @@
       display: block;
     }
 
+    /* Sections */
     section {
       padding: 76px 0;
     }
@@ -212,6 +215,7 @@
       font-size: 1.02rem;
     }
 
+    /* Sobre mí */
     .about-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -242,6 +246,7 @@
       margin: 0;
     }
 
+    /* Recorrido */
     .exp-list {
       display: flex;
       flex-direction: column;
@@ -318,6 +323,7 @@
       margin-bottom: 2px;
     }
 
+    /* Filtros y Proyectos */
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
@@ -461,6 +467,7 @@
       font-style: italic;
     }
 
+    /* Formación y herramientas */
     .edu-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -502,6 +509,7 @@
       font-size: 0.9rem;
     }
 
+    /* Contacto / Footer */
     footer {
       background-color: var(--accent);
       color: #FFFFFF;
@@ -515,7 +523,7 @@
     }
 
     footer p {
-      color: rgba(255, 255, 255, 0.9);
+      color: rgba(255, 255, 255, 0.88);
       max-width: 62ch;
       font-size: 1.05rem;
       margin-bottom: 32px;
@@ -605,10 +613,408 @@
   </header>
 
   <main>
+    <!-- Hero -->
     <section class="hero">
       <div class="container hero-grid">
         <div>
           <h1>Hola, soy Abril Torralva</h1>
           <p class="hero-subtitle">Licenciada en Psicología, educadora y coordinadora de proyectos educativos.</p>
           <p class="hero-bio">
-            Acompañé procesos de aprendizaje en el aula, coordiné un congreso educativo para 11 países de América Latina y hoy me formo en Política Educativa en la Universidad Torcuato Di Tella. Busco aportar mi experiencia en coordinación
+            Acompañé procesos de aprendizaje en el aula, coordiné un congreso educativo para 11 países de América Latina y hoy me formo en Política Educativa en la Universidad Torcuato Di Tella. Busco aportar mi experiencia en coordinación de programas y proyectos en organizaciones sociales, espacios de política educativa o gestión pública.
+          </p>
+          <div class="btn-group">
+            <a href="https://wa.me/5491156907262?text=Hola%20Abril,%20vi%20tu%20web%20profesional%20y%20me%20gustar%C3%ADa%20conversar%20con%20vos" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Escribime por WhatsApp
+            </a>
+            <a href="#producciones" class="btn btn-secondary">
+              Conocé mis trabajos
+            </a>
+          </div>
+        </div>
+        <div>
+          <img src="retrato.jpg" alt="Abril Torralva" class="hero-photo" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="sobre-mi" class="section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Quién soy y qué me mueve</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Toda mi carrera está atravesada por la educación. La educación que recibí desde chica me forjó como persona y me cambió la vida; por eso estoy convencida de que es el eslabón clave para que una sociedad funcione. Con los años entendí que, además del trabajo en el aula, me interesa profundamente la política como herramienta para generar oportunidades reales de aprendizaje a gran escala, tanto desde las organizaciones de la sociedad civil como desde el ámbito de la política educativa.
+            </p>
+            <p>
+              Soy Licenciada en Psicología (UCA) y trabajé cuatro años como docente. Enseñar en contextos muy distintos —desde un aula equipada en Recoleta hasta un galpón en Barracas o la secundaria del Barrio Mugica— me enseñó que en cualquier lugar se puede enseñar y aprender con voluntad, esfuerzo y creatividad, y que las comunidades tienen una potencia enorme que vale la pena escuchar y convertir en proyecto.
+            </p>
+          </div>
+          <div class="about-text">
+            <p>
+              En mi trabajo llevo la creatividad como bandera, me comprometo con responsabilidad con cada proyecto que asumo y construyo vínculos desde el respeto y la escucha. Me interesa especialmente el liderazgo estudiantil y los liderazgos colectivos, y disfruto armar equipo para que las cosas pasen.
+            </p>
+            <div class="quote-box">
+              <p>“Descubrí que lo que más disfruto es diseñar experiencias de aprendizaje significativas y creativas para los estudiantes.”</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recorrido -->
+    <section id="recorrido">
+      <div class="container">
+        <div class="section-header">
+          <h2>Mi recorrido</h2>
+          <p>Experiencias de coordinación regional, trabajo en aula y acompañamiento educativo.</p>
+        </div>
+
+        <div class="exp-list">
+          <!-- Latido Latino -->
+          <article class="exp-card exp-featured">
+            <div>
+              <div class="exp-meta">Enseñá por Argentina · Marzo a septiembre de 2026</div>
+              <h3>Coordinadora General de Latido Latino 2026</h3>
+              <p>
+                Coordiné de manera integral la novena edición de Latido Latino —y primera realizada en Argentina—, el congreso regional de la red Teach For All que reunió a más de 250 participantes y organizaciones de 11 países aliados. Tuve a cargo la planificación, la agenda, el presupuesto, la logística, el seguimiento de proveedores, la articulación de alianzas con empresas hoteleras y de transporte, y el fortalecimiento de la red de alumni en América Latina. También participé en estrategias de búsqueda de recursos y en la redacción de una propuesta de financiamiento ante la Unión Europea.
+              </p>
+              <div class="exp-takeaway">
+                <strong>Qué me llevé:</strong> Insertarme en un equipo latinoamericano ya conformado y con pocos meses por delante fue un desafío enorme. Aprendí que se puede liderar con calma, respeto y alegría incluso frente a problemas urgentes, y que escuchar al equipo suele ser el mejor punto de partida para innovar.
+              </div>
+              <a href="https://www.ensenaporargentina.org/latidolatino2026" target="_blank" rel="noopener noreferrer" class="project-link">
+                Conocer Latido Latino 2026 ↗
+              </a>
+            </div>
+            <div>
+              <img src="latido-latino.jpg" alt="Abril Torralva en el escenario de Latido Latino 2026" class="exp-photo" />
+            </div>
+          </article>
+
+          <!-- Enseñá por Argentina -->
+          <article class="exp-card">
+            <div class="exp-meta">Enseñá por Argentina · 2024 – 2025</div>
+            <h3>Programa de Liderazgo Colectivo y Docente de Jornada Extendida</h3>
+            <p>
+              Participé de este programa de dos años que combina 300 horas de formación en liderazgo con práctica docente en escuelas públicas de la Ciudad de Buenos Aires. Durante dos años di clases en la secundaria del Polo Educativo Mugica (Barrio Mugica) y trabajé en el espacio <em>Investigación en Acción</em>, articulando ciencias sociales, estrategias de aprendizaje y habilidades socioemocionales (autonomía, autorregulación y empatía). También adapté materiales para estudiantes migrantes de habla rusa, china y portuguesa usando el inglés como idioma puente, diseñé junto con mis estudiantes proyectos comunitarios distinguidos en la Feria de Ciencias de CABA y fui tutora en el seminario de formación de la cohorte 2026 en el Colegio Madre Teresa.
+            </p>
+            <div class="exp-takeaway">
+              <strong>Qué me llevé:</strong> Trabajar en el Barrio Mugica transformó mi manera de mirar y escuchar. Confirmé que mi fortaleza está en armar equipo con los estudiantes y diseñar propuestas pedagógicas que conecten la escuela con su realidad cotidiana.
+            </div>
+          </article>
+
+          <!-- Fundación SCALA -->
+          <article class="exp-card">
+            <div class="exp-meta">Fundación SCALA · 2025</div>
+            <h3>Asesora pedagógica — Proyecto “SCALA en escuelas”</h3>
+            <p>
+              Durante todo 2025 acompañé como asesora pedagógica a la Fundación SCALA en el desarrollo de “SCALA en escuelas”, un producto educativo de ocho clases pensado para que los chicos reciban herramientas para crear su propio emprendimiento. Mi aporte estuvo en la mirada pedagógica: ayudar a diseñar bien las clases y la forma de llevarlas adelante.
+            </p>
+          </article>
+
+          <!-- Otras experiencias -->
+          <article class="exp-card">
+            <div class="exp-meta">2018 – 2023</div>
+            <h3>Otras experiencias en educación e infancia</h3>
+            <ul class="other-exp-list">
+              <li>
+                <strong>Au pair en Eslovaquia (2023)</strong>
+                Un año acompañando la crianza y el aprendizaje de dos niñas de 2 y 6 años cuya lengua materna era el eslovaco, comunicándonos íntegramente en inglés.
+              </li>
+              <li>
+                <strong>Maestra de inglés — Nightingale Kindergarten (2021 – 2022)</strong>
+                Dos años a cargo de sala de dos en un colegio bilingüe, planificando y dictando clases en inglés y acompañando el vínculo con las familias.
+              </li>
+              <li>
+                <strong>Auxiliar de sala — Red Layla (febrero – abril 2022)</strong>
+                Planificación y dictado de unidades pedagógicas, informes de seguimiento y reuniones con familias.
+              </li>
+              <li>
+                <strong>Mentoría virtual “Construir Comunidad” — Fundación Horacio Zorraquín (2019)</strong>
+                Acompañamiento virtual a docentes y estudiantes de la Escuela N.º 4 “Héroes de Malvinas” de Zárate en el diseño de un proyecto comunitario premiado por la fundación.
+              </li>
+              <li>
+                <strong>Talleres de salud menstrual (2019)</strong>
+                Facilitación de charlas y material educativo en séptimo grado con Always en escuelas.
+              </li>
+              <li>
+                <strong>Acompañamiento terapéutico escolar (2018)</strong>
+                Acompañamiento individual a un adolescente en su trayectoria escolar en articulación con la psicóloga a cargo.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Producciones y proyectos -->
+    <section id="producciones" class="section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Producciones y proyectos destacados</h2>
+          <p>Una selección de investigaciones, análisis de política educativa y experiencias pedagógicas que diseñé o coordiné.</p>
+        </div>
+
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">Todos (9)</button>
+          <button class="filter-btn" data-filter="politica">Política Educativa (5)</button>
+          <button class="filter-btn" data-filter="aula">Proyectos en Aula y Comunidad (4)</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 1. TIF -->
+          <article class="project-card" data-category="politica">
+            <div>
+              <span class="project-tag tag-policy">Política Educativa</span>
+              <h3>La construcción del liderazgo escolar a lo largo de la trayectoria docente (TIF)</h3>
+              <p class="project-subtitle">Especialización en Política Educativa (UTDT) · Noviembre 2026 · Aprobado con 9</p>
+              <p class="project-desc">
+                En mi trabajo final integrador analicé qué oportunidades ofrece el sistema educativo de CABA para reconocer y acompañar, antes de llegar a un cargo directivo, lo que llamo “precursores del liderazgo”. Combiné revisión normativa (Ley 6.544 y política <em>Ser Docente</em>) con una entrevista al Subsecretario de Planeamiento e Innovación Educativa de CABA, Óscar Ghillione. Propongo pensar la preparación directiva como un proceso continuo con roles intermedios claros y acompañados.
+              </p>
+            </div>
+            <a href="https://drive.google.com/file/d/1cW5bMXuF7mmoC309qKOJMSRB4Z2tfAeH/view" target="_blank" rel="noopener noreferrer" class="project-link">
+              Leer trabajo completo ↗
+            </a>
+          </article>
+
+          <!-- 2. Video Política Educativa -->
+          <article class="project-card" data-category="politica">
+            <div>
+              <span class="project-tag tag-policy">Política Educativa</span>
+              <h3>Trabajo sobre Política Educativa: formación docente</h3>
+              <p class="project-subtitle">Video de análisis en primera persona · Especialización en Política Educativa (UTDT)</p>
+              <p class="project-desc">
+                En este video de cinco minutos recorro la historia de la formación y las políticas docentes en Argentina —desde las escuelas normales y la Ley 1420 hasta el INFoD y los sistemas de evaluación— para pensar cómo cada decisión impacta en la vida cotidiana del aula. Cruzo ese recorrido con mi propia experiencia docente y con las propuestas de Argentinos por la Educación para jerarquizar la carrera y la formación.
+              </p>
+            </div>
+            <a href="https://drive.google.com/file/d/14kk4onF5zm8VN4GBSBSAucx38g4KN6tJ/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="project-link">
+              Ver video ↗
+            </a>
+          </article>
+
+          <!-- 3. Memorando -->
+          <article class="project-card" data-category="politica">
+            <div>
+              <span class="project-tag tag-policy">Política Educativa</span>
+              <h3>Ingreso vs. Acceso en el sistema universitario argentino</h3>
+              <p class="project-subtitle">Memorando académico · Materia “La Universidad Argentina: Política, Gestión y Sentido” (UTDT)</p>
+              <p class="project-desc">
+                Un análisis sobre la tensión entre el ingreso irrestricto y el acceso efectivo en la universidad pública argentina, apoyado en datos de deserción y en una comparación con los sistemas de Bolivia, Chile y Brasil. A partir de ese diagnóstico, diseño una propuesta de ingreso por etapas para la UBA que busca mejorar el acompañamiento inicial sin perder equidad, evaluando tanto sus beneficios como sus tensiones institucionales.
+              </p>
+            </div>
+            <a href="https://drive.google.com/file/d/1McOQUoXVCd6a0Ii45klmCiBJPAIH2dl9/view" target="_blank" rel="noopener noreferrer" class="project-link">
+              Leer memorando (PDF) ↗
+            </a>
+          </article>
+
+          <!-- 4. M.A.T.E. -->
+          <article class="project-card" data-category="politica">
+            <div>
+              <span class="project-tag tag-policy">Política Educativa</span>
+              <h3>M.A.T.E. (Movimiento Argentino de Transformación y Encuentro)</h3>
+              <p class="project-subtitle">Participación · Política Educativa y Comunidad</p>
+              <p class="project-desc">
+                Soy parte de M.A.T.E., un grupo mayormente de jóvenes que creemos que la política puede cambiar la sociedad y que para hacer política no hacen falta cargos, sino pensar en una comunidad y, conociéndola y con evidencia, generar propuestas para transformarla. En el movimiento aporto ideas, construcción y diseño de propuestas, y sobre todo ideas de educación para el grupo. Entre nuestras iniciativas, realizamos encuestas en Devoto para un proyecto sobre qué hacer con la cárcel de Devoto, una charla de salud mental y deporte para un club deportivo y su comunidad, y participamos de la charla sobre la Generación Z en la UCA, a la que fui en representación de M.A.T.E.
+              </p>
+            </div>
+            <a href="https://www.instagram.com/hagamos.mate" target="_blank" rel="noopener noreferrer" class="project-link">
+              Conocer M.A.T.E. en Instagram ↗
+            </a>
+          </article>
+
+          <!-- 5. Charla Generación Z -->
+          <article class="project-card" data-category="politica">
+            <div>
+              <span class="project-tag tag-policy">Política Educativa</span>
+              <h3>Charla “¿Quién conduce a la generación Z?”</h3>
+              <p class="project-subtitle">Participación como panelista · Universidad Católica Argentina (UCA), noviembre de 2026</p>
+              <p class="project-desc">
+                Participé como panelista en representación de M.A.T.E. en este encuentro intergeneracional para escuchar a la Gen Z en la Universidad Católica Argentina (UCA), junto a Fede y Mercedes de Jóvenes por el Clima.
+              </p>
+            </div>
+            <div class="project-links-group">
+              <a href="https://lnkd.in/p/eKJ9NPDi" target="_blank" rel="noopener noreferrer" class="project-link">
+                Publicación en LinkedIn ↗
+              </a>
+              <a href="https://drive.google.com/file/d/1UURjztCf7ly6XlPXbRgIny8jNIBBnkvh/view" target="_blank" rel="noopener noreferrer" class="project-link">
+                Video de la charla ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- 6. EcoEmprendedores -->
+          <article class="project-card" data-category="aula">
+            <div>
+              <span class="project-tag tag-class">Proyectos en Aula y Comunidad</span>
+              <h3>EcoEmprendedores: impacto ambiental y comunitario</h3>
+              <p class="project-subtitle">Proyecto interdisciplinario · Escuela Polo Educativo Mugica (EEM 6 D.E. 1), 2025</p>
+              <div class="project-gallery">
+                <img src="reciclaje-punto.jpg" alt="Punto de reciclaje de botellas y tapitas en la escuela" />
+                <img src="reciclaje-estudiantes.jpg" alt="Estudiantes decorando el punto de reciclaje" />
+              </div>
+              <p class="project-desc">
+                Diseñé este proyecto para primer año de secundaria dentro de la Jornada Extendida <em>Aprende +</em>, integrando investigación en acción, matemática y alfabetización. Partimos de un diagnóstico sobre los residuos en la escuela y el barrio, nos vinculamos con cooperativas y emprendedores sustentables, e instalamos junto a los estudiantes un punto de reciclaje de botellas y tapitas en la escuela para promover la separación en origen y reducir plásticos de un solo uso.
+              </p>
+            </div>
+            <a href="https://docs.google.com/document/d/1pYir954yEfvANNFeCn7k5RJZywSYoaKGEdeYughqq4Y/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="project-link">
+              Ver planificación del proyecto ↗
+            </a>
+          </article>
+
+          <!-- 7. Proyecto del agua -->
+          <article class="project-card" data-category="aula">
+            <div>
+              <span class="project-tag tag-class">Proyectos en Aula y Comunidad</span>
+              <h3>Conociéndonos como el Agua</h3>
+              <p class="project-subtitle">Recurso pedagógico digital · Estudiantes de 7mo grado</p>
+              <p class="project-desc">
+                Una página web que construí junto a mis estudiantes de séptimo grado para trabajar una unidad sobre el cuidado del agua. Funcionó como una pizarra virtual viva con línea de tiempo clase a clase, juegos, autoevaluaciones y las investigaciones de los grupos (“Las Máquinas” y “Los Valientes”) sobre hidratación, acceso al agua potable y contaminación. Fue mi primera experiencia integrando herramientas digitales e inteligencia artificial en el aula.
+              </p>
+            </div>
+            <a href="https://abriltorralva.wixsite.com/my-site" target="_blank" rel="noopener noreferrer" class="project-link">
+              Visitar el sitio del proyecto ↗
+            </a>
+          </article>
+
+          <!-- 8. Revista Aula Naturaleza -->
+          <article class="project-card" data-category="aula">
+            <div>
+              <span class="project-tag tag-class">Proyectos en Aula y Comunidad</span>
+              <h3>Revista Aula Naturaleza: “Experiencias de Profesionales y Alumni de Enseñá por Argentina en Quinta Esencia”</h3>
+              <p class="project-subtitle">Coordinación y gestión · Intercambio Aula Naturaleza (2025)</p>
+              <p class="project-desc">
+                En 2025 participé con una beca de Aula Naturaleza, un intercambio de Ciencia para Argentina junto a Quinta Esencia y Amartya para aprender sobre educación ambiental. Coordiné la creación y gestión de la revista “Experiencias de Profesionales y Alumni de Enseñá por Argentina en Quinta Esencia”, que reúne historias de profesionales, alumni y staff: descubrimientos, risas, desafíos y aprender con la naturaleza como compañera.
+              </p>
+            </div>
+            <a href="https://heyzine.com/flip-book/8f26d20b7c.html" target="_blank" rel="noopener noreferrer" class="project-link">
+              Explorar la revista ↗
+            </a>
+          </article>
+
+          <!-- 9. Arte callejero y emociones -->
+          <article class="project-card" data-category="aula">
+            <div>
+              <span class="project-tag tag-class">Proyectos en Aula y Comunidad</span>
+              <h3>Arte callejero y emociones</h3>
+              <p class="project-subtitle">Proyecto propio en el aula · Jornada Extendida en Barracas, 2025</p>
+              <img src="arte-lana-roja.jpg" alt="Cierre del proyecto de arte callejero y emociones con lana roja" class="project-single-img" />
+              <p class="project-desc">
+                Un proyecto que diseñé para explorar la historia y el presente del arte callejero y los murales en Barracas y La Boca —los barrios de mis estudiantes— articulándolo con una unidad previa sobre reconocimiento emocional. Como no contábamos con una pared para pintar, armamos un mural en papel en nuestro espacio educativo: los chicos dibujaron a dos chicas sosteniendo distintas emociones como si fueran globos unidos por lana roja.
+              </p>
+            </div>
+            <span class="project-note">Experiencia documentada en el aula</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formación y herramientas -->
+    <section id="formacion">
+      <div class="container">
+        <div class="section-header">
+          <h2>Formación y herramientas</h2>
+        </div>
+
+        <div class="edu-grid">
+          <div class="edu-box">
+            <h3>Formación académica y complementaria</h3>
+            <ul class="edu-list">
+              <li>
+                <strong>Especialización en Política Educativa</strong>
+                <span>Universidad Torcuato Di Tella (2025 – en curso)</span>
+              </li>
+              <li>
+                <strong>Licenciatura en Psicología</strong>
+                <span>Universidad Católica Argentina (2017 – 2022) · Tesis sobre la implementación de la Educación Sexual Integral (ESI) en las provincias argentinas, con foco en el norte del país.</span>
+              </li>
+              <li>
+                <strong>Programa de Liderazgo Colectivo</strong>
+                <span>Enseñá por Argentina (2024 – 2025), incluyendo el intercambio de educación ambiental Aula Naturaleza en Quinta Esencia junto a Amartya (2025).</span>
+              </li>
+              <li>
+                <strong>Curso de Oratoria</strong>
+                <span>Aprender de Grandes, dictado por Gerry Garbulsky (2024).</span>
+              </li>
+              <li>
+                <strong>Actualización en diagnóstico y tratamiento de la dislexia</strong>
+                <span>NeuroEduca (2020).</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="edu-box">
+            <h3>Herramientas y competencias</h3>
+            <ul class="edu-list">
+              <li>
+                <strong>Gestión y liderazgo</strong>
+                <span>Planificación y seguimiento de proyectos, presupuestos, coordinación de equipos interdisciplinarios y articulación con aliados y proveedores.</span>
+              </li>
+              <li>
+                <strong>Diseño pedagógico</strong>
+                <span>Elaboración de secuencias didácticas, proyectos interdisciplinarios y proyectos de impacto comunitario.</span>
+              </li>
+              <li>
+                <strong>Herramientas digitales e IA</strong>
+                <span>Google Workspace (avanzado), Canva (uso frecuente) y herramientas de IA (ChatGPT, Claude, Gemini) en desarrollo continuo —de hecho, el desarrollo de esta landing fue realizado por mí con Gemini AI—.</span>
+              </li>
+              <li>
+                <strong>Idiomas</strong>
+                <span>Inglés intermedio con experiencia concreta enseñando y trabajando en inglés (colegio bilingüe, experiencia au pair en Eslovaquia y adaptación de materiales para estudiantes migrantes).</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contacto -->
+  <footer id="contacto">
+    <div class="container">
+      <h2>Conversemos</h2>
+      <p>
+        Si estás armando equipo, impulsando un proyecto educativo o buscando sumar mirada pedagógica y de gestión, me encantaría conversar. Me entusiasman especialmente los desafíos ligados a la coordinación de proyectos, el acompañamiento a escuelas, el diseño pedagógico y el trabajo con comunidades, pero estoy abierta a conocer propuestas nuevas en organizaciones sociales, instituciones educativas o el sector público. Escribime y charlamos.
+      </p>
+      <div class="contact-actions">
+        <a href="https://wa.me/5491156907262?text=Hola%20Abril,%20vi%20tu%20web%20profesional%20y%20me%20gustar%C3%ADa%20conversar%20con%20vos" target="_blank" rel="noopener noreferrer" class="btn btn-light">
+          Escribime por WhatsApp
+        </a>
+        <a href="mailto:abriltorralva@gmail.com" class="btn btn-outline-light">
+          abriltorralva@gmail.com
+        </a>
+        <a href="https://www.linkedin.com/in/abriltorralva" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+          LinkedIn ↗
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <span>Abril Torralva · Buenos Aires, Argentina</span>
+        <span>Desarrollo web realizado con Gemini AI</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        filterButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+
+        const filter = button.getAttribute('data-filter');
+
+        projectCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
